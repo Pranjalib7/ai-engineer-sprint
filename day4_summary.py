@@ -28,3 +28,7 @@ search_headlines(df, "qui")
 user_keyword = input("\nEnter a keyword to search headlines (or press Enter for 'qui'): ").strip()
 keyword_to_use = user_keyword if user_keyword else "qui"
 search_headlines(df, keyword_to_use)
+print("\n--- Latest 5 Headlines ---")
+for idx, title in enumerate(df["title"].head(5), start=1):
+    print(f"{idx}. {title}")
+    
